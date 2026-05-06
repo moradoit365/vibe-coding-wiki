@@ -34,11 +34,24 @@
 - 순서가 중요한 페이지는 `00`, `01`, `02` 같은 숫자 prefix를 사용한다.
 - 새 페이지를 추가하면 반드시 `TOC.md`도 함께 갱신한다.
 
+## 이슈 관리 규칙
+
+- 할 일은 가능하면 GitHub Issues로 먼저 등록한다.
+- 큰 작업 하나보다 작은 작업 여러 개로 나눈다.
+- 이슈 제목은 `type: summary` 형식을 따른다.
+- 문서 원고 작업은 `docs`, 목차 작업은 `toc`, 실습 작업은 `practice`, 아이디어는 `idea` 라벨을 사용한다.
+- 이슈를 만들 때는 저장소를 명시한다: `gh issue create --repo moradoit365/vibe-coding-wiki`.
+- GitHub CLI 계정이 다르면 먼저 전환한다: `gh auth switch --hostname github.com --user moradoit365`.
+- 작업 커밋에는 관련 이슈 번호를 본문에 적는다.
+- 아직 진행 중이면 `Refs #번호`, 완료하면 `Closes #번호`를 사용한다.
+- 이슈를 닫기 전에 관련 파일, 목차 링크, WikiDocs 동기화 필요 여부를 확인한다.
+
 ## 커밋 규칙
 
 - 한 커밋에는 하나의 목적만 담는다.
 - 문서 초안, 목차 변경, 이미지 추가, 문장 다듬기는 가능하면 분리한다.
 - 커밋 메시지는 `gitmessage.txt` 형식을 따른다.
+- 이슈와 관련된 커밋은 메시지 본문에 `Refs #번호` 또는 `Closes #번호`를 포함한다.
 - 변경 전후로 `git status --short`를 확인한다.
 
 ## 금지 사항
