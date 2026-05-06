@@ -4,3 +4,8 @@ dist/
 build/
 .env
 .env.*
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
