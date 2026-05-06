@@ -1,4 +1,4 @@
-# Claude Code 시작하기
+# Claude Code 사용법
 
 Claude Code도 터미널과 코드베이스를 기반으로 작업하는 AI 코딩 도구입니다.
 
